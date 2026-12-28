@@ -1,0 +1,28 @@
+[
+  {
+    "slug": "make-vs-zapier",
+    "title": "Make vs Zapier (2026): Which AI Automation Platform Saves More Money?",
+    "tool_a": "make",
+    "tool_b_name": "Zapier",
+    "tool_b_url": "https://zapier.com",
+    "verdict": "Choose Make if you want visual multi-step workflows at 3x–5x lower cost per task. Choose Zapier if you only need simple 2-step triggers across niche enterprise apps.",
+    "rows": [
+      ["Starting Paid Price", "$9/month (10,000 ops)", "$19.99/month (750 tasks)"],
+      ["Visual Builder", "Free-form canvas with branching", "Linear step-by-step editor"],
+      ["Best For", "Creators, agencies & API workflows", "Non-technical quick app triggers"]
+    ]
+  },
+  {
+    "slug": "elevenlabs-vs-murf",
+    "title": "ElevenLabs vs Murf AI (2026): Best AI Voice Generator for YouTube & Shorts",
+    "tool_a": "elevenlabs",
+    "tool_b_name": "Murf AI",
+    "tool_b_url": "https://murf.ai",
+    "verdict": "ElevenLabs wins on voice realism, emotional pacing, and API speed for automated video pipelines. Murf AI is handy if you want a built-in slide/video timeline editor.",
+    "rows": [
+      ["Starting Paid Price", "$5/month (Starter)", "$19/month (Creator)"],
+      ["Voice Cloning", "Included on Starter+", "Higher tiers only"],
+      ["Best For", "YouTube automation, dubbing & APIs", "Corporate presentations & voiceovers"]
+    ]
+  }
+]

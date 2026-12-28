@@ -186,10 +186,20 @@ def render_footer(site_name: str) -> str:
 </footer>"""
 
 
-def build_index(config: dict, tools: list[dict]) -> str:
+def build_index(config: dict, tools: list[dict], comparisons: list[dict]) -> str:
     site_name = config["site_name"]
     tagline = config["site_tagline"]
     site_url = config["site_url"].rstrip("/")
+
+    comp_links = "".join(
+        f'<li><a href="compare/{html.escape(c["slug"])}.html">{html.escape(c["title"])}</a></li>'
+        for c in comparisons
+    )
+    comparisons_section = (
+        f'<section class="box" style="margin-bottom:48px;"><h2>Popular Comparisons</h2><ul>{comp_links}</ul></section>'
+        if comparisons
+        else ""
+    )
 
     categories = sorted({t.get("category", "Productivity") for t in tools})
     pills = '<button class="pill active" data-cat="all">All</button>' + "".join(
@@ -232,6 +242,7 @@ def build_index(config: dict, tools: list[dict]) -> str:
   <section class="grid" id="toolGrid">
     {''.join(cards)}
   </section>
+  {comparisons_section}
 </main>
 {render_footer(site_name)}
 <script>
@@ -347,13 +358,64 @@ def build_tool_page(config: dict, tool: dict, all_tools: list[dict], affiliates:
 """
 
 
-def build_sitemap(site_url: str, tools: list[dict]) -> str:
+def build_comparison_page(
+    config: dict, comp: dict, tools_by_slug: dict, affiliates: dict
+) -> str:
+    site_name = config["site_name"]
+    site_url = config["site_url"].rstrip("/")
+    tool_a = tools_by_slug.get(comp["tool_a"], {"name": comp["tool_a"], "slug": comp["tool_a"], "official_url": "#"})
+    outbound_a, is_aff_a = resolve_outbound_url(tool_a, affiliates, config.get("default_ref_param", "ref=site"))
+    rel_a = "sponsored nofollow noopener" if is_aff_a else "nofollow noopener"
+
+    rows_html = "".join(
+        f"<tr><td style='padding:10px;border-bottom:1px solid var(--border);font-weight:600;'>{html.escape(r[0])}</td>"
+        f"<td style='padding:10px;border-bottom:1px solid var(--border);'>{html.escape(r[1])}</td>"
+        f"<td style='padding:10px;border-bottom:1px solid var(--border);color:var(--muted);'>{html.escape(r[2])}</td></tr>"
+        for r in comp.get("rows", [])
+    )
+
+    head = render_head(f"{comp['title']} | {site_name}", comp["verdict"][:155], f"{site_url}/compare/{comp['slug']}.html")
+    return f"""{head}
+<body>
+{render_header(site_name, "../index.html")}
+<main class="container" style="padding: 36px 20px;">
+  <p><a href="../index.html">&larr; Back to all AI tools</a></p>
+  <h1>{html.escape(comp['title'])}</h1>
+  <div class="box" style="margin: 20px 0;">
+    <h2>Quick Verdict</h2>
+    <p>{html.escape(comp['verdict'])}</p>
+    <a class="btn" href="{html.escape(outbound_a)}" target="_blank" rel="{rel_a}">Try {html.escape(tool_a['name'])} &rarr;</a>
+  </div>
+  <div class="box" style="overflow-x:auto;">
+    <table style="width:100%;border-collapse:collapse;text-align:left;">
+      <thead>
+        <tr>
+          <th style="padding:10px;border-bottom:1px solid var(--border);">Feature</th>
+          <th style="padding:10px;border-bottom:1px solid var(--border);">{html.escape(tool_a['name'])}</th>
+          <th style="padding:10px;border-bottom:1px solid var(--border);">{html.escape(comp['tool_b_name'])}</th>
+        </tr>
+      </thead>
+      <tbody>{rows_html}</tbody>
+    </table>
+  </div>
+</main>
+{render_footer(site_name)}
+</body>
+</html>
+"""
+
+
+def build_sitemap(site_url: str, tools: list[dict], comparisons: list[dict]) -> str:
     base = site_url.rstrip("/")
     today = dt.date.today().isoformat()
     urls = [f"<url><loc>{base}/</loc><lastmod>{today}</lastmod></url>"]
     for t in tools:
         urls.append(
             f"<url><loc>{base}/tools/{html.escape(t['slug'])}.html</loc><lastmod>{today}</lastmod></url>"
+        )
+    for c in comparisons:
+        urls.append(
+            f"<url><loc>{base}/compare/{html.escape(c['slug'])}.html</loc><lastmod>{today}</lastmod></url>"
         )
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -367,25 +429,35 @@ def main() -> None:
     config = json.loads((DATA_DIR / "site_config.json").read_text(encoding="utf-8"))
     affiliates = json.loads((DATA_DIR / "affiliates.json").read_text(encoding="utf-8"))
     tools = json.loads((DATA_DIR / "tools.json").read_text(encoding="utf-8"))
+    comp_path = DATA_DIR / "comparisons.json"
+    comparisons = json.loads(comp_path.read_text(encoding="utf-8")) if comp_path.exists() else []
+    tools_by_slug = {t["slug"]: t for t in tools}
 
     tools_dir = DIST_DIR / "tools"
+    compare_dir = DIST_DIR / "compare"
     tools_dir.mkdir(parents=True, exist_ok=True)
+    compare_dir.mkdir(parents=True, exist_ok=True)
 
-    (DIST_DIR / "index.html").write_text(build_index(config, tools), encoding="utf-8")
+    (DIST_DIR / "index.html").write_text(build_index(config, tools, comparisons), encoding="utf-8")
     for tool in tools:
         (tools_dir / f"{tool['slug']}.html").write_text(
             build_tool_page(config, tool, tools, affiliates),
             encoding="utf-8",
         )
+    for comp in comparisons:
+        (compare_dir / f"{comp['slug']}.html").write_text(
+            build_comparison_page(config, comp, tools_by_slug, affiliates),
+            encoding="utf-8",
+        )
 
     (DIST_DIR / "sitemap.xml").write_text(
-        build_sitemap(config["site_url"], tools), encoding="utf-8"
+        build_sitemap(config["site_url"], tools, comparisons), encoding="utf-8"
     )
     (DIST_DIR / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nSitemap: {config['site_url'].rstrip('/')}/sitemap.xml\n",
         encoding="utf-8",
     )
-    print(f"[build_site] Built {len(tools)} tool pages into {DIST_DIR}")
+    print(f"[build_site] Built {len(tools)} tool pages and {len(comparisons)} comparison pages into {DIST_DIR}")
 
 
 if __name__ == "__main__":
