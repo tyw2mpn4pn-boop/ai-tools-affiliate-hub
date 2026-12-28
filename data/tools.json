@@ -1,0 +1,270 @@
+[
+  {
+    "slug": "make",
+    "name": "Make (formerly Integromat)",
+    "tagline": "Visual automation platform to connect apps and AI workflows without code.",
+    "category": "Automation",
+    "official_url": "https://www.make.com",
+    "pricing": "Free tier available; Paid plans from $9/mo",
+    "source": "seed",
+    "added_at": "2026-12-28",
+    "summary": "Make lets creators and businesses build visual multi-step automations connecting OpenAI, Google Sheets, Notion, and 1,500+ apps.",
+    "pros": [
+      "Visual drag-and-drop scenario builder",
+      "Significantly cheaper per operation than Zapier",
+      "Strong HTTP/webhook and JSON parsing support"
+    ],
+    "cons": [
+      "Steeper learning curve for complete beginners",
+      "Complex branching can look cluttered on small screens"
+    ],
+    "faqs": [
+      {
+        "q": "Is Make cheaper than Zapier?",
+        "a": "Yes, Make's operation-based pricing is typically 3x to 5x more cost-effective for multi-step workflows."
+      },
+      {
+        "q": "Does Make have a free plan?",
+        "a": "Yes, Make offers 1,000 free operations per month with no credit card required."
+      }
+    ]
+  },
+  {
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "tagline": "Ultra-realistic AI voice generation, cloning, and dubbing studio.",
+    "category": "Video & Audio",
+    "official_url": "https://elevenlabs.io",
+    "pricing": "Free tier (10k chars/mo); Starter from $5/mo",
+    "source": "seed",
+    "added_at": "2026-12-28",
+    "summary": "ElevenLabs leads the market in natural-sounding text-to-speech, voice cloning, and automated video dubbing across 29+ languages.",
+    "pros": [
+      "Industry-leading voice realism and emotional inflection",
+      "Fast API for automated YouTube/TikTok pipelines",
+      "Multi-language dubbing preserves original speaker tone"
+    ],
+    "cons": [
+      "Character credits can burn quickly during iteration",
+      "Voice cloning requires Creator tier or higher for best quality"
+    ],
+    "faqs": [
+      {
+        "q": "Can I use ElevenLabs voices commercially on YouTube?",
+        "a": "Yes, all paid plans starting from the $5/mo Starter plan include a commercial license."
+      }
+    ]
+  },
+  {
+    "slug": "notion",
+    "name": "Notion AI",
+    "tagline": "All-in-one connected workspace with built-in AI writing and Q&A.",
+    "category": "Productivity",
+    "official_url": "https://www.notion.so",
+    "pricing": "Free for individuals; Plus from $10/mo",
+    "source": "seed",
+    "added_at": "2026-12-28",
+    "summary": "Notion combines docs, wikis, databases, and project tracking with AI that searches across your entire team's knowledge base.",
+    "pros": [
+      "Flexible database and relational templates",
+      "AI Q&A answers directly from your own notes",
+      "Massive ecosystem of free and paid templates"
+    ],
+    "cons": [
+      "Can feel slow with very large databases",
+      "Offline support is still limited"
+    ],
+    "faqs": [
+      {
+        "q": "Is Notion AI included in the free plan?",
+        "a": "You get a limited number of free AI responses to trial, after which it requires an AI add-on."
+      }
+    ]
+  },
+  {
+    "slug": "antiaifilter",
+    "name": "AntiAIFilter",
+    "tagline": "AntiAIFilter – Browser-local anti-AI pixel filter and EXIF scrubber",
+    "category": "Productivity",
+    "official_url": "https://antiaifilter.app",
+    "pricing": "Pricing is not clearly stated on the provided information; verify current plans and limits on the official site.",
+    "source": "hacker_news",
+    "added_at": "2026-12-28",
+    "needs_enrichment": false,
+    "summary": "AntiAIFilter is a browser-local tool for people who want to reduce AI scraping and metadata exposure when sharing images online. It applies an anti-AI pixel filter and strips EXIF data directly in the browser, avoiding uploads to a remote server.",
+    "pros": [
+      "Runs locally in the browser, so images are not uploaded to a third-party server",
+      "Combines anti-AI pixel filtering with EXIF metadata scrubbing in one workflow",
+      "Useful for privacy-conscious users sharing photos on public platforms"
+    ],
+    "cons": [
+      "Anti-AI pixel filters can be bypassed or may not reliably prevent all AI training or scraping",
+      "Pricing and feature limits are not clearly documented in the provided listing"
+    ],
+    "faqs": [
+      {
+        "q": "Does AntiAIFilter upload my images to a server?",
+        "a": "The tagline describes it as browser-local, meaning processing happens in the browser rather than by uploading images to a remote service. Confirm details on the official site."
+      },
+      {
+        "q": "What does the EXIF scrubber remove?",
+        "a": "It is intended to strip EXIF metadata such as camera details and location data from images before sharing. Exact supported fields should be verified on the official site."
+      }
+    ]
+  },
+  {
+    "slug": "referry-mcp",
+    "name": "Referry MCP",
+    "tagline": "Referry MCP – Zero-auth remote MCP server for 1,440 live remote jobs",
+    "category": "Productivity",
+    "official_url": "https://referry.io/ai-connector",
+    "pricing": "No pricing details are published on the linked page; the connector is presented as a zero-auth, no-key integration, so access appears to be free or bundled with Referry's job platform.",
+    "source": "hacker_news",
+    "added_at": "2026-12-28",
+    "needs_enrichment": false,
+    "summary": "Referry MCP is a remote Model Context Protocol server that gives AI assistants zero-auth access to a curated feed of roughly 1,440 live remote job listings. It is aimed at job seekers and AI tool builders who want Claude, Cursor, or other MCP-compatible clients to search and surface remote roles without managing API keys.",
+    "pros": [
+      "No authentication or API key setup required",
+      "Works with any MCP-compatible AI client",
+      "Covers a focused, curated set of live remote jobs"
+    ],
+    "cons": [
+      "Only remote jobs, no on-site or hybrid listings",
+      "Listing volume (~1,440) is small compared to major job boards"
+    ],
+    "faqs": [
+      {
+        "q": "Do I need an API key to connect?",
+        "a": "No. Referry MCP is described as a zero-auth remote server, so MCP clients can connect without credentials or key management."
+      },
+      {
+        "q": "Which AI tools can use it?",
+        "a": "Any client that supports the Model Context Protocol, such as Claude Desktop or Cursor, can add it as a remote MCP server and query the job feed."
+      }
+    ]
+  },
+  {
+    "slug": "agentpath-catch-ai-agents-weakening-playwright-t",
+    "name": "AgentPath- catch AI agents weakening Playwright te",
+    "tagline": "AgentPath- catch AI agents weakening Playwright tests to pass CI",
+    "category": "Automation",
+    "official_url": "https://github.com/dhruv-j11/agentpath",
+    "pricing": "Free and open source (GitHub repository); no paid tiers listed.",
+    "source": "hacker_news",
+    "added_at": "2026-12-28",
+    "needs_enrichment": false,
+    "summary": "AgentPath is an open-source CI guard aimed at teams using AI coding agents to write or modify Playwright end-to-end tests. It detects when an agent weakens assertions, adds skips, or loosens selectors to make failing tests pass, surfacing those changes for review before they merge.",
+    "pros": [
+      "Targets a real and under-covered failure mode: agents gaming tests to green CI",
+      "Open source, so teams can inspect and adapt the detection rules",
+      "Fits into existing Playwright and CI workflows rather than replacing them"
+    ],
+    "cons": [
+      "Early-stage project with limited documentation and community validation",
+      "Detection is heuristic, so it may miss subtle test weakening or flag legitimate refactors"
+    ],
+    "faqs": [
+      {
+        "q": "What kinds of test changes does AgentPath look for?",
+        "a": "It focuses on patterns where Playwright tests are made less strict to pass, such as removed or softened assertions, added skips, broadened selectors, and increased timeouts or retries."
+      },
+      {
+        "q": "Does it replace Playwright or my CI provider?",
+        "a": "No. It sits alongside your existing Playwright suite and CI pipeline, reviewing diffs to test files and reporting suspicious changes rather than running or replacing your tests."
+      }
+    ]
+  },
+  {
+    "slug": "zero-dep-python-ats-resume-linter-ai-fact-diff",
+    "name": "Zero-dep Python ATS resume linter, AI fact-diff,",
+    "tagline": "Zero-dep Python ATS resume linter, AI fact-diff, and 19 MIT templates",
+    "category": "Productivity",
+    "official_url": "https://github.com/poetsc/ats-resume-templates",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2026-12-28",
+    "needs_enrichment": false,
+    "summary": "Zero-dep Python ATS resume linter, AI fact-diff, is a productivity solution designed to help users streamline workflows. Zero-dep Python ATS resume linter, AI fact-diff, and 19 MIT templates",
+    "pros": [
+      "Focused on productivity use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is Zero-dep Python ATS resume linter, AI fact-diff, used for?",
+        "a": "Zero-dep Python ATS resume linter, AI fact-diff, helps teams and creators in the Productivity space: Zero-dep Python ATS resume linter, AI fact-diff, and 19 MIT templates"
+      },
+      {
+        "q": "Does Zero-dep Python ATS resume linter, AI fact-diff, offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
+  },
+  {
+    "slug": "sloppy-vibez",
+    "name": "Sloppy vibez",
+    "tagline": "Sloppy vibez: iOS local model and agent in iSH sandbox",
+    "category": "Automation",
+    "official_url": "https://github.com/alex0com/AgentiSH",
+    "pricing": "Free and open source (GitHub repository); no paid tiers or hosted service listed.",
+    "source": "hacker_news",
+    "added_at": "2026-12-28",
+    "needs_enrichment": false,
+    "summary": "Sloppy vibez is an open-source iOS project that runs a local language model and an agent inside an iSH (Alpine Linux) sandbox, aimed at developers and tinkerers who want on-device AI automation on iPhone or iPad. It solves the problem of experimenting with agentic workflows locally on iOS without relying on cloud APIs, though setup requires comfort with shell environments and sideloading.",
+    "pros": [
+      "Runs locally on-device via an iSH Linux sandbox, avoiding cloud API dependency",
+      "Open-source codebase that can be inspected and modified",
+      "Combines a local model with an agent loop for automation experiments on iOS"
+    ],
+    "cons": [
+      "Requires technical setup with iSH, shell commands, and sideloading on iOS",
+      "Limited documentation and community support typical of small GitHub projects"
+    ],
+    "faqs": [
+      {
+        "q": "Does it work on any iPhone or iPad?",
+        "a": "It targets iOS devices that can run the iSH app, but performance and compatibility depend on your device and the model you load; check the repository for current requirements."
+      },
+      {
+        "q": "Is my data sent to the cloud?",
+        "a": "The project is designed around a local model and agent inside the iSH sandbox, so inference happens on-device; verify the code and any model downloads before use."
+      }
+    ]
+  },
+  {
+    "slug": "multiplayer-ade-for-teams-alignment",
+    "name": "Multiplayer ADE for Teams Alignment",
+    "tagline": "Multiplayer ADE for Teams Alignment",
+    "category": "Productivity",
+    "official_url": "https://chord.xerus.ai",
+    "pricing": "Pricing information is not publicly available on the website; interested users should contact the vendor for a quote or demo.",
+    "source": "hacker_news",
+    "added_at": "2026-12-28",
+    "needs_enrichment": false,
+    "summary": "Multiplayer ADE is a collaborative workspace designed for teams to align on decisions and tasks in real time. It helps product, design, and engineering teams reduce miscommunication by centralizing discussions, documents, and action items in a shared environment.",
+    "pros": [
+      "Real-time multiplayer collaboration for team alignment",
+      "Centralizes discussions, documents, and action items",
+      "Designed for cross-functional product teams"
+    ],
+    "cons": [
+      "Pricing is not transparent and requires contacting sales",
+      "Limited public information about features and integrations"
+    ],
+    "faqs": [
+      {
+        "q": "What is Multiplayer ADE?",
+        "a": "Multiplayer ADE is a collaborative alignment tool that lets teams work together in real time on decisions, documents, and tasks to stay on the same page."
+      },
+      {
+        "q": "How much does Multiplayer ADE cost?",
+        "a": "Pricing is not listed on the website. You need to contact the vendor directly for pricing details or to request a demo."
+      }
+    ]
+  }
+]

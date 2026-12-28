@@ -1,0 +1,22 @@
+{
+  "make": {
+    "affiliate_url": "https://www.make.com/en/register?pc=YOUR_AFFILIATE_ID",
+    "commission": "20% recurring for 12 months",
+    "network": "PartnerStack"
+  },
+  "elevenlabs": {
+    "affiliate_url": "https://elevenlabs.io/?from=YOUR_AFFILIATE_ID",
+    "commission": "22% recurring for 12 months",
+    "network": "PartnerStack"
+  },
+  "notion": {
+    "affiliate_url": "https://affiliate.notion.so/YOUR_AFFILIATE_ID",
+    "commission": "50% of first year",
+    "network": "PartnerStack"
+  },
+  "jasper": {
+    "affiliate_url": "https://jasper.ai/?fpr=YOUR_AFFILIATE_ID",
+    "commission": "25%-30% recurring",
+    "network": "FirstPromoter"
+  }
+}

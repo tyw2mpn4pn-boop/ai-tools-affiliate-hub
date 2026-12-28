@@ -1,0 +1,13 @@
+{
+  "site_name": "AIToolRadar",
+  "site_tagline": "Honest, Daily-Updated Reviews & Comparisons of the Best AI & SaaS Tools",
+  "site_url": "https://example.com",
+  "default_ref_param": "ref=aitoolradar",
+  "categories": [
+    "Writing & SEO",
+    "Video & Audio",
+    "Coding & Dev",
+    "Automation",
+    "Productivity"
+  ]
+}
