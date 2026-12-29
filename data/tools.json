@@ -266,5 +266,98 @@
         "a": "Pricing is not listed on the website. You need to contact the vendor directly for pricing details or to request a demo."
       }
     ]
+  },
+  {
+    "slug": "chorus-review",
+    "name": "Chorus Review",
+    "tagline": "Chorus Review – multimodal review to solve the code review bottleneck",
+    "category": "Coding & Dev",
+    "official_url": "https://buildwithchorus.com/review",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2026-12-29",
+    "needs_enrichment": false,
+    "summary": "Chorus Review is a coding & dev solution designed to help users streamline workflows. Chorus Review – multimodal review to solve the code review bottleneck",
+    "pros": [
+      "Focused on coding & dev use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is Chorus Review used for?",
+        "a": "Chorus Review helps teams and creators in the Coding & Dev space: Chorus Review – multimodal review to solve the code review bottleneck"
+      },
+      {
+        "q": "Does Chorus Review offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
+  },
+  {
+    "slug": "uncraq",
+    "name": "Uncraq",
+    "tagline": "Uncraq: Put Humpty Dumpty back together with AI in the browser",
+    "category": "Productivity",
+    "official_url": "https://omalled.com/projects/apps/uncraq",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2026-12-29",
+    "needs_enrichment": false,
+    "summary": "Uncraq is a productivity solution designed to help users streamline workflows. Uncraq: Put Humpty Dumpty back together with AI in the browser",
+    "pros": [
+      "Focused on productivity use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is Uncraq used for?",
+        "a": "Uncraq helps teams and creators in the Productivity space: Uncraq: Put Humpty Dumpty back together with AI in the browser"
+      },
+      {
+        "q": "Does Uncraq offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
+  },
+  {
+    "slug": "projects-first-agent-skills-cryptographic-hitl",
+    "name": "Projects First Agent Skills–Cryptographic HITL",
+    "tagline": "Projects First Agent Skills–Cryptographic HITL Gates for AI Agents",
+    "category": "Automation",
+    "official_url": "https://github.com/ekanatha-urivakili/projects-first-agent-skills/blob/main/docs/demo-profiles-terminal.mp4",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2026-12-29",
+    "needs_enrichment": false,
+    "summary": "Projects First Agent Skills–Cryptographic HITL is a automation solution designed to help users streamline workflows. Projects First Agent Skills–Cryptographic HITL Gates for AI Agents",
+    "pros": [
+      "Focused on automation use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is Projects First Agent Skills–Cryptographic HITL used for?",
+        "a": "Projects First Agent Skills–Cryptographic HITL helps teams and creators in the Automation space: Projects First Agent Skills–Cryptographic HITL Gates for AI Agents"
+      },
+      {
+        "q": "Does Projects First Agent Skills–Cryptographic HITL offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
   }
 ]
