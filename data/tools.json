@@ -359,5 +359,98 @@
         "a": "Visit the official website via the link above to check current free tier or trial availability."
       }
     ]
+  },
+  {
+    "slug": "ru-skydive",
+    "name": "Ru-skydive",
+    "tagline": "Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
+    "category": "Automation",
+    "official_url": "https://github.com/uniteonline/ru-open-skydive",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2026-12-30",
+    "needs_enrichment": false,
+    "summary": "Ru-skydive is a automation solution designed to help users streamline workflows. Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
+    "pros": [
+      "Focused on automation use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is Ru-skydive used for?",
+        "a": "Ru-skydive helps teams and creators in the Automation space: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server"
+      },
+      {
+        "q": "Does Ru-skydive offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
+  },
+  {
+    "slug": "didakt",
+    "name": "Didakt",
+    "tagline": "Didakt – Search papers and read PDFs in your terminal",
+    "category": "Productivity",
+    "official_url": "https://github.com/hexaquarks/didakt",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2026-12-30",
+    "needs_enrichment": false,
+    "summary": "Didakt is a productivity solution designed to help users streamline workflows. Didakt – Search papers and read PDFs in your terminal",
+    "pros": [
+      "Focused on productivity use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is Didakt used for?",
+        "a": "Didakt helps teams and creators in the Productivity space: Didakt – Search papers and read PDFs in your terminal"
+      },
+      {
+        "q": "Does Didakt offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
+  },
+  {
+    "slug": "training-a-neural-network-to-beat-me-at-star",
+    "name": "Training a neural network to beat me at Star",
+    "tagline": "Training a neural network to beat me at Star Realms",
+    "category": "Productivity",
+    "official_url": "https://jessefredrickson.medium.com/star-realms-ai-2ea33e2fb5e9",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2026-12-30",
+    "needs_enrichment": false,
+    "summary": "Training a neural network to beat me at Star is a productivity solution designed to help users streamline workflows. Training a neural network to beat me at Star Realms",
+    "pros": [
+      "Focused on productivity use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is Training a neural network to beat me at Star used for?",
+        "a": "Training a neural network to beat me at Star helps teams and creators in the Productivity space: Training a neural network to beat me at Star Realms"
+      },
+      {
+        "q": "Does Training a neural network to beat me at Star offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
   }
 ]
