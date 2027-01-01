@@ -545,5 +545,98 @@
         "a": "Visit the official website via the link above to check current free tier or trial availability."
       }
     ]
+  },
+  {
+    "slug": "silentdiff",
+    "name": "SilentDiff",
+    "tagline": "SilentDiff – audit what your AI coding agent changed vs. what you asked",
+    "category": "Automation",
+    "official_url": "https://cozec.github.io/silentdiff",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2027-01-01",
+    "needs_enrichment": false,
+    "summary": "SilentDiff is a automation solution designed to help users streamline workflows. SilentDiff – audit what your AI coding agent changed vs. what you asked",
+    "pros": [
+      "Focused on automation use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is SilentDiff used for?",
+        "a": "SilentDiff helps teams and creators in the Automation space: SilentDiff – audit what your AI coding agent changed vs. what you asked"
+      },
+      {
+        "q": "Does SilentDiff offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
+  },
+  {
+    "slug": "ai-still-sucks-at-editing-long-form-we-fixed-tha",
+    "name": "AI still sucks at editing long form. We Fixed that",
+    "tagline": "AI still sucks at editing long form. We Fixed that",
+    "category": "Productivity",
+    "official_url": "https://www.autoeditor.app",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2027-01-01",
+    "needs_enrichment": false,
+    "summary": "AI still sucks at editing long form. We Fixed that is a productivity solution designed to help users streamline workflows. AI still sucks at editing long form. We Fixed that",
+    "pros": [
+      "Focused on productivity use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is AI still sucks at editing long form. We Fixed that used for?",
+        "a": "AI still sucks at editing long form. We Fixed that helps teams and creators in the Productivity space: AI still sucks at editing long form. We Fixed that"
+      },
+      {
+        "q": "Does AI still sucks at editing long form. We Fixed that offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
+  },
+  {
+    "slug": "a-memory-augmented-large-language-model",
+    "name": "A Memory-Augmented Large Language Model",
+    "tagline": "A Memory-Augmented Large Language Model",
+    "category": "Productivity",
+    "official_url": "https://cosenselabs.com",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2027-01-01",
+    "needs_enrichment": false,
+    "summary": "A Memory-Augmented Large Language Model is a productivity solution designed to help users streamline workflows. A Memory-Augmented Large Language Model",
+    "pros": [
+      "Focused on productivity use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is A Memory-Augmented Large Language Model used for?",
+        "a": "A Memory-Augmented Large Language Model helps teams and creators in the Productivity space: A Memory-Augmented Large Language Model"
+      },
+      {
+        "q": "Does A Memory-Augmented Large Language Model offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
   }
 ]
