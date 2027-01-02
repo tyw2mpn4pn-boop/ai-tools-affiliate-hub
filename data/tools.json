@@ -638,5 +638,98 @@
         "a": "Visit the official website via the link above to check current free tier or trial availability."
       }
     ]
+  },
+  {
+    "slug": "vision-x",
+    "name": "Vision X",
+    "tagline": "Vision X",
+    "category": "Productivity",
+    "official_url": "https://github.com/mrdulasolutions/VisionX",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2027-01-02",
+    "needs_enrichment": false,
+    "summary": "Vision X is a productivity solution designed to help users streamline workflows. Vision X",
+    "pros": [
+      "Focused on productivity use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is Vision X used for?",
+        "a": "Vision X helps teams and creators in the Productivity space: Vision X"
+      },
+      {
+        "q": "Does Vision X offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
+  },
+  {
+    "slug": "mushroom-designer",
+    "name": "Mushroom Designer",
+    "tagline": "Mushroom Designer",
+    "category": "Productivity",
+    "official_url": "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2027-01-02",
+    "needs_enrichment": false,
+    "summary": "Mushroom Designer is a productivity solution designed to help users streamline workflows. Mushroom Designer",
+    "pros": [
+      "Focused on productivity use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is Mushroom Designer used for?",
+        "a": "Mushroom Designer helps teams and creators in the Productivity space: Mushroom Designer"
+      },
+      {
+        "q": "Does Mushroom Designer offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
+  },
+  {
+    "slug": "pixel-6a-running-mainline-linux-7-3-with-full",
+    "name": "Pixel 6a running mainline Linux 7.3 with full",
+    "tagline": "Pixel 6a running mainline Linux 7.3 with full hardware support",
+    "category": "Productivity",
+    "official_url": "https://github.com/lava/omamobile/tree/pixel6a",
+    "pricing": "Check official site for latest pricing",
+    "source": "hacker_news",
+    "added_at": "2027-01-02",
+    "needs_enrichment": false,
+    "summary": "Pixel 6a running mainline Linux 7.3 with full is a productivity solution designed to help users streamline workflows. Pixel 6a running mainline Linux 7.3 with full hardware support",
+    "pros": [
+      "Focused on productivity use cases",
+      "Quick web-based onboarding",
+      "Active recent launch and community interest"
+    ],
+    "cons": [
+      "Newer product; verify long-term roadmap before enterprise rollout",
+      "Pricing and limits may change as features evolve"
+    ],
+    "faqs": [
+      {
+        "q": "What is Pixel 6a running mainline Linux 7.3 with full used for?",
+        "a": "Pixel 6a running mainline Linux 7.3 with full helps teams and creators in the Productivity space: Pixel 6a running mainline Linux 7.3 with full hardware support"
+      },
+      {
+        "q": "Does Pixel 6a running mainline Linux 7.3 with full offer a free trial?",
+        "a": "Visit the official website via the link above to check current free tier or trial availability."
+      }
+    ]
   }
 ]
